@@ -40,14 +40,17 @@ The **ZQM Labs scavenger-hunt organizer toolkit** helps a host prepare and run a
 ## Installation
 
 No build step: the toolkit is Markdown guides, templates, and small Python
-scripts. Clone the repo and work from its root:
+scripts. Clone the repo and work from its root. The documentation checks need
+Python 3; QR sign generation additionally requires the `segno` dependency:
 
 ```bash
 git clone https://github.com/ZQM-Labs/organizer-toolkit.git
 cd organizer-toolkit
+python -m pip install -r qr-kit/requirements.txt
 ```
 
-To run the documentation checks locally (Python 3, no extra dependencies):
+The dependency above is needed for QR sign generation; the offline Python
+preflight itself uses the standard library. To run the documentation checks locally (Python 3, no extra dependencies):
 
 ```bash
 python scripts/check_docs.py
