@@ -1,6 +1,6 @@
 <!-- markdownlint-disable MD033 MD012 -->
 
-# Lab Assistant's Toolkit — ZQM Labs
+# Lab Assistant's Toolkit — prepare, print, and operate approved ZQM Labs events
 
 <!-- ZQM-START -->
 <!-- markdownlint-disable MD033 -->
@@ -14,7 +14,11 @@
 
 The **ZQM Labs scavenger-hunt organizer toolkit** helps a host prepare and run a location-based game in a school, workplace, neighborhood, or community venue. It covers setup checklists, QR-sign generation and printing, event-day troubleshooting, and FAQs. Organizers should verify venue permissions, supervision, weather plans, accessibility, and the specific kit's requirements before an event.
 
-## Repository role and status
+## Purpose and scope
+
+Host-facing guides and offline tools for preparing QR kits, print materials, and community events. Generated artifacts do not activate a game or certify venue readiness.
+
+## Status
 
 **Status:** Active, public. Organizer ("Lab Assistant") operations documentation for ZQM Labs games.
 
@@ -22,7 +26,7 @@ The **ZQM Labs scavenger-hunt organizer toolkit** helps a host prepare and run a
 
 **What it contributes:** It is the operational half of running an event — everything an organizer needs between receiving a kit and event night. Game content itself lives in quest-packs; field failures and adaptations found using this toolkit are recorded in playtests.
 
-## Start here
+## Quickstart
 
 1. [`guides/setup-checklist.md`](guides/setup-checklist.md) — the
    week-by-week countdown: what to do 2 weeks out, 1 week out, the day
@@ -165,6 +169,32 @@ Record failures and adaptations in the [playtest repository](https://github.com/
 - [playtests](https://github.com/ZQM-Labs/playtests) — playtest protocol and results
 - [zqmlabs-site](https://github.com/ZQM-Labs/zqmlabs-site) — the public website
 
+## Coordinate reference systems and spatial semantics
+
+This repository provides host procedures, QR/sign generation, and offline event planning; it does not certify the geographic accuracy or safety of a route. Route coordinates and checkpoint definitions belong to the exact quest pack and must be checked against the real venue. GPS is a fallible arrival method; test device accuracy and provide approved manual alternatives. Do not treat generated QR signs, sample coordinates, or a printable schedule as proof of venue approval or field readiness.
+
+## Data provenance and licensing
+
+The public example kit is structurally valid but is not a verified or booked event. The offline host-run generator and outcome calculator use local/manual inputs; they do not create playable quests, track player locations, take photos, link to payment systems, or establish measured commercial results. Keep active access codes, private kit JSON, paid answers, printed sign HTML, participant locations, and personal data out of public repositories. Record provenance/license for third-party maps, images, and printed materials.
+
+## Performance and operational limits
+
+The QR preflight checks structure, code uniqueness, safe HTTPS player URL construction, and optional alignment to an exact pack; it does not verify entitlements, venue approvals, browser compatibility, or field safety. The offline event-kit generator creates a printable sheet and JSON schedule only. Neither tool provisions a live event or backend service. Test print quality, QR scanning, GPS/manual fallback, and host procedures on the actual devices and venue.
+
+## Security and privacy
+
+Treat active QR/access codes as private bearer material. Never commit generated sign HTML, private kit files, participant locations, or paid answers. The aggregate outcomes calculator accepts manually entered team counts and suppresses small cohorts; do not infer individual outcomes or measured sales conversions from synthetic examples. Restrict access to private kit files and use approved channels for organizer delivery. Venue permissions, supervision, weather, accessibility, and emergency plans remain human operational gates.
+
+## Relationships
+
+- **Quest content:** [quest-packs](https://github.com/ZQM-Labs/quest-packs) stores public samples and release editions; [quest-authoring](https://github.com/ZQM-Labs/quest-authoring) defines the format and validator.
+- **Player runtime:** [quest-player](https://github.com/ZQM-Labs/quest-player) consumes packs and supports QR, typed-code, GPS, and observation fallback paths where configured.
+- **Field evidence:** [playtests](https://github.com/ZQM-Labs/playtests) records version-specific device and venue outcomes; a generated kit is not a playtest.
+
+## Maintenance
+
+Maintained independently by ZQM Labs. Documentation checks use Python; QR generation requires the `segno` dependency from `qr-kit/requirements.txt`. The CI workflow also runs local QR-manager checks and Python/Node tests on the self-hosted runners. Revalidate generated QR output, pack alignment, privacy suppression, and print behavior whenever kit formats or player URLs change.
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
@@ -186,3 +216,4 @@ Work through the setup checklist before your event, print your materials
 using the print specs, and keep the day-of troubleshooting guide handy
 while the game runs. Start with [Start here](#start-here) if this is your
 first event.
+undefined
