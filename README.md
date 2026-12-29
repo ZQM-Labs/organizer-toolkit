@@ -41,6 +41,14 @@ Host-facing guides and offline tools for preparing QR kits, print materials, and
    event; keep on your phone during it.
 5. [`faq.md`](faq.md) — the questions organizers actually ask.
 
+### Usage
+
+Work through the setup checklist before your event, print your materials
+using the print specs, and keep the day-of troubleshooting guide handy
+while the game runs. Start with [Start here](#start-here) if this is your
+first event.
+undefined
+
 ## Installation
 
 No build step: the toolkit is Markdown guides, templates, and small Python
@@ -169,6 +177,17 @@ Record failures and adaptations in the [playtest repository](https://github.com/
 - [playtests](https://github.com/ZQM-Labs/playtests) — playtest protocol and results
 - [zqmlabs-site](https://github.com/ZQM-Labs/zqmlabs-site) — the public website
 
+## Validation
+
+This repository uses GitHub Actions for continuous integration. See [CI workflow](.github/workflows/ci.yml) for details.
+
+To validate locally:
+
+```bash
+# Run documentation checks
+python scripts/check_docs.py
+```
+
 ## Coordinate reference systems and spatial semantics
 
 This repository provides host procedures, QR/sign generation, and offline event planning; it does not certify the geographic accuracy or safety of a route. Route coordinates and checkpoint definitions belong to the exact quest pack and must be checked against the real venue. GPS is a fallible arrival method; test device accuracy and provide approved manual alternatives. Do not treat generated QR signs, sample coordinates, or a printable schedule as proof of venue approval or field readiness.
@@ -198,22 +217,3 @@ Maintained independently by ZQM Labs. Documentation checks use Python; QR genera
 ## License
 
 MIT — see [LICENSE](LICENSE).
-
-## Validation
-
-This repository uses GitHub Actions for continuous integration. See [CI workflow](.github/workflows/ci.yml) for details.
-
-To validate locally:
-
-```bash
-# Run documentation checks
-python scripts/check_docs.py
-```
-
-## Usage
-
-Work through the setup checklist before your event, print your materials
-using the print specs, and keep the day-of troubleshooting guide handy
-while the game runs. Start with [Start here](#start-here) if this is your
-first event.
-undefined
