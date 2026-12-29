@@ -49,7 +49,7 @@ while the game runs. Start with [Start here](#start-here) if this is your
 first event.
 undefined
 
-## Installation
+### Installation
 
 No build step: the toolkit is Markdown guides, templates, and small Python
 scripts. Clone the repo and work from its root. The documentation checks need
