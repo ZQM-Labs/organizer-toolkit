@@ -45,7 +45,7 @@ Host-facing guides and offline tools for preparing QR kits, print materials, and
 
 Work through the setup checklist before your event, print your materials
 using the print specs, and keep the day-of troubleshooting guide handy
-while the game runs. Start with [Start here](docs/index.md#start-here) if this is your
+while the game runs. Start with [Start here](docs/index.md) if this is your
 first event.
 undefined
 
